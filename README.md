@@ -7,6 +7,17 @@ I enjoy solving complex technical problems, improving system reliability, and cr
 I'm currently expanding my skills in Kubernetes, Terraform, and cloud-native DevOps practices while preparing for advanced AWS roles.
 
 💡 I believe in clean automation, strong documentation, and continuous learning.
+## 🛠️ Tech Stack
+
+- AWS  
+- Linux  
+- Docker  
+- Kubernetes  
+- Terraform  
+- Jenkins  
+- GitHub Actions  
+- Python  
+
 
 ![AWS](https://img.shields.io/badge/AWS-Cloud-orange)
 ![Linux](https://img.shields.io/badge/Linux-Admin-red)
