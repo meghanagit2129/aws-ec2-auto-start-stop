@@ -1,3 +1,13 @@
+# Hi, I'm Meghana 👋
+![AWS](https://img.shields.io/badge/AWS-Cloud-orange)
+![Linux](https://img.shields.io/badge/Linux-Admin-red)
+![Terraform](https://img.shields.io/badge/Terraform-IaC-blue)
+![Docker](https://img.shields.io/badge/Docker-Containers-2496ED)
+![Jenkins](https://img.shields.io/badge/Jenkins-CI/CD-D24939)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-Automation-2088FF)
+![Python](https://img.shields.io/badge/Python-Scripting-3776AB)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-Orchestration-326CE5)
+
 # AWS EC2 Auto Start/Stop Automation
 
 A simple automation project that starts and stops an EC2 instance using AWS CLI.  
