@@ -1,4 +1,13 @@
 # Hi, I'm Meghana 👋
+
+I'm a Senior Linux & AWS DevOps Engineer with 12+ years of experience building, automating, and supporting cloud and on‑prem infrastructure. I specialize in Linux administration, AWS cloud services, CI/CD pipelines, containerization, and infrastructure automation.
+
+I enjoy solving complex technical problems, improving system reliability, and creating smooth automation workflows. My work spans across major enterprise environments including CVS Health, AT&T, and HSBC.
+
+I'm currently expanding my skills in Kubernetes, Terraform, and cloud-native DevOps practices while preparing for advanced AWS roles.
+
+💡 I believe in clean automation, strong documentation, and continuous learning.
+
 ![AWS](https://img.shields.io/badge/AWS-Cloud-orange)
 ![Linux](https://img.shields.io/badge/Linux-Admin-red)
 ![Terraform](https://img.shields.io/badge/Terraform-IaC-blue)
